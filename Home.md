@@ -359,14 +359,14 @@ RESTful Resource Controllers:
 	- Resource controllers make it easier to build RESTful controllers around resources
 
 Actions Handled By Resource Controller
-Verb	Path	Action	Route Name
-GET	/resource	index	resource.index
-GET	/resource/create	create	resource.create
-POST	/resource	store	resource.store
-GET	/resource/{resource}	show	resource.show
-GET	/resource/{resource}/edit	edit	resource.edit
-PUT/PATCH	/resource/{resource}	update	resource.update
-DELETE	/resource/{resource}	destroy	resource.destroy
+Verbs		Path	Action				Route 	Name
+GET			/resource					index	resource.index
+GET			/resource/create			create	resource.create
+POST		/resource					store	resource.store
+GET			/resource/{resource}		show	resource.show
+GET			/resource/{resource}/edit	edit	resource.edit
+PUT/PATCH	/resource/{resource}		update	resource.update
+DELETE		/resource/{resource}		destroy	resource.destroy
 
 Handling Missing Methods:
 	- a catch-all method may be defined which will be called when no other matching method is found on a given controller
